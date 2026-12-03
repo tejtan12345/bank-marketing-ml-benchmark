@@ -1,0 +1,423 @@
+{
+  "eda": {
+    "rows": 41188,
+    "columns": 21,
+    "raw_duplicates": 12,
+    "removed_repeated_profiles": 2021,
+    "missing_by_column": {
+      "age": 0,
+      "job": 330,
+      "marital": 80,
+      "education": 1731,
+      "default": 8597,
+      "housing": 990,
+      "loan": 990,
+      "contact": 0,
+      "month": 0,
+      "day_of_week": 0,
+      "campaign": 0,
+      "pdays": 0,
+      "previous": 0,
+      "poutcome": 0,
+      "emp.var.rate": 0,
+      "cons.price.idx": 0,
+      "cons.conf.idx": 0,
+      "euribor3m": 0,
+      "nr.employed": 0
+    },
+    "splits": [
+      {
+        "rows": 23362,
+        "positive": 1111,
+        "rate": 0.04755585994349799
+      },
+      {
+        "rows": 7775,
+        "positive": 845,
+        "rate": 0.10868167202572347
+      },
+      {
+        "rows": 8030,
+        "positive": 2490,
+        "rate": 0.31008717310087175
+      }
+    ],
+    "train_target_by_contact": {
+      "cellular": 0.05718475073313783,
+      "telephone": 0.04005482790130978
+    },
+    "train_numeric_summary": {
+      "age": {
+        "count": 23362.0,
+        "mean": 40.3016,
+        "std": 9.2709,
+        "min": 18.0,
+        "25%": 33.0,
+        "50%": 39.0,
+        "75%": 47.0,
+        "max": 61.0
+      },
+      "campaign": {
+        "count": 23362.0,
+        "mean": 2.9744,
+        "std": 3.3517,
+        "min": 1.0,
+        "25%": 1.0,
+        "50%": 2.0,
+        "75%": 3.0,
+        "max": 56.0
+      },
+      "pdays": {
+        "count": 23362.0,
+        "mean": 998.7445,
+        "std": 15.9387,
+        "min": 3.0,
+        "25%": 999.0,
+        "50%": 999.0,
+        "75%": 999.0,
+        "max": 999.0
+      },
+      "previous": {
+        "count": 23362.0,
+        "mean": 0.0054,
+        "std": 0.0732,
+        "min": 0.0,
+        "25%": 0.0,
+        "50%": 0.0,
+        "75%": 0.0,
+        "max": 1.0
+      },
+      "emp.var.rate": {
+        "count": 23362.0,
+        "mean": 1.2596,
+        "std": 0.2741,
+        "min": -0.1,
+        "25%": 1.1,
+        "50%": 1.4,
+        "75%": 1.4,
+        "max": 1.4
+      },
+      "cons.price.idx": {
+        "count": 23362.0,
+        "mean": 93.9289,
+        "std": 0.3402,
+        "min": 93.2,
+        "25%": 93.918,
+        "50%": 93.994,
+        "75%": 93.994,
+        "max": 94.465
+      },
+      "cons.conf.idx": {
+        "count": 23362.0,
+        "mean": -39.1565,
+        "std": 3.0231,
+        "min": -42.7,
+        "25%": -42.7,
+        "50%": -36.4,
+        "75%": -36.4,
+        "max": -36.1
+      },
+      "euribor3m": {
+        "count": 23362.0,
+        "mean": 4.9035,
+        "std": 0.1248,
+        "min": 4.191,
+        "25%": 4.858,
+        "50%": 4.96,
+        "75%": 4.963,
+        "max": 5.045
+      },
+      "nr.employed": {
+        "count": 23362.0,
+        "mean": 5215.2169,
+        "std": 17.5346,
+        "min": 5191.0,
+        "25%": 5191.0,
+        "50%": 5228.1,
+        "75%": 5228.1,
+        "max": 5228.1
+      }
+    },
+    "train_categorical_levels": {
+      "job": {
+        "blue-collar": 5693,
+        "admin.": 5650,
+        "technician": 4108,
+        "services": 2336,
+        "management": 1535,
+        "entrepreneur": 836,
+        "self-employed": 819,
+        "housemaid": 731,
+        "retired": 717,
+        "unemployed": 528,
+        "Unknown": 243,
+        "student": 166
+      },
+      "marital": {
+        "married": 14985,
+        "single": 5623,
+        "divorced": 2715,
+        "Unknown": 39
+      },
+      "education": {
+        "university.degree": 6379,
+        "high.school": 5298,
+        "basic.9y": 3569,
+        "professional.course": 3078,
+        "basic.4y": 2579,
+        "basic.6y": 1416,
+        "Unknown": 1034,
+        "illiterate": 9
+      },
+      "default": {
+        "no": 16816,
+        "Unknown": 6544,
+        "yes": 2
+      },
+      "housing": {
+        "yes": 11529,
+        "no": 11222,
+        "Unknown": 611
+      },
+      "loan": {
+        "no": 19076,
+        "yes": 3675,
+        "Unknown": 611
+      },
+      "contact": {
+        "telephone": 13132,
+        "cellular": 10230
+      },
+      "month": {
+        "may": 7517,
+        "jul": 6160,
+        "aug": 4691,
+        "jun": 4310,
+        "nov": 617,
+        "oct": 67
+      },
+      "day_of_week": {
+        "mon": 5199,
+        "wed": 4675,
+        "tue": 4646,
+        "thu": 4573,
+        "fri": 4269
+      },
+      "poutcome": {
+        "nonexistent": 23236,
+        "failure": 120,
+        "success": 6
+      }
+    }
+  },
+  "validation_models": {
+    "logistic": {
+      "validation": {
+        "average_precision": 0.09601818816606324,
+        "roc_auc": 0.4827734658503888,
+        "precision": 0.12386652158142909,
+        "recall": 0.808284023668639,
+        "f1": 0.2148136499449599,
+        "confusion_matrix": [
+          [
+            2099,
+            4831
+          ],
+          [
+            162,
+            683
+          ]
+        ]
+      },
+      "threshold": 0.0006535622653585711,
+      "fit_seconds": 0.325
+    },
+    "sgd_logistic": {
+      "validation": {
+        "average_precision": 0.12949306905509986,
+        "roc_auc": 0.5134636303867073,
+        "precision": 0.12598123683706683,
+        "recall": 0.778698224852071,
+        "f1": 0.2168754119973632,
+        "confusion_matrix": [
+          [
+            2365,
+            4565
+          ],
+          [
+            187,
+            658
+          ]
+        ]
+      },
+      "threshold": 4.079568927067416e-05,
+      "fit_seconds": 0.476
+    },
+    "gaussian_nb": {
+      "validation": {
+        "average_precision": 0.18345918465701794,
+        "roc_auc": 0.6161020176404792,
+        "precision": 0.28372739916550765,
+        "recall": 0.24142011834319527,
+        "f1": 0.2608695652173913,
+        "confusion_matrix": [
+          [
+            6415,
+            515
+          ],
+          [
+            641,
+            204
+          ]
+        ]
+      },
+      "threshold": 0.999999986708417,
+      "fit_seconds": 0.082
+    },
+    "knn": {
+      "validation": {
+        "average_precision": 0.11271957244984035,
+        "roc_auc": 0.5233296617912002,
+        "precision": 0.1241883116883117,
+        "recall": 0.7242603550295857,
+        "f1": 0.21202147930019055,
+        "confusion_matrix": [
+          [
+            2614,
+            4316
+          ],
+          [
+            233,
+            612
+          ]
+        ]
+      },
+      "threshold": 0.028531165163002376,
+      "fit_seconds": 0.063
+    },
+    "decision_tree": {
+      "validation": {
+        "average_precision": 0.09852563682699146,
+        "roc_auc": 0.44820009050778276,
+        "precision": 0.10872362326299537,
+        "recall": 1.0,
+        "f1": 0.19612394104676803,
+        "confusion_matrix": [
+          [
+            3,
+            6927
+          ],
+          [
+            0,
+            845
+          ]
+        ]
+      },
+      "threshold": 0.0810754678481894,
+      "fit_seconds": 0.21
+    },
+    "random_forest": {
+      "validation": {
+        "average_precision": 0.1096173804107478,
+        "roc_auc": 0.5251436597590444,
+        "precision": 0.11970125151392814,
+        "recall": 0.7017751479289941,
+        "f1": 0.2045180203483359,
+        "confusion_matrix": [
+          [
+            2569,
+            4361
+          ],
+          [
+            252,
+            593
+          ]
+        ]
+      },
+      "threshold": 0.3235453486536368,
+      "fit_seconds": 1.094
+    },
+    "extra_trees": {
+      "validation": {
+        "average_precision": 0.11125213137746413,
+        "roc_auc": 0.5280550219011757,
+        "precision": 0.12147887323943662,
+        "recall": 0.6532544378698225,
+        "f1": 0.20486175542772314,
+        "confusion_matrix": [
+          [
+            2938,
+            3992
+          ],
+          [
+            293,
+            552
+          ]
+        ]
+      },
+      "threshold": 0.4015988663855581,
+      "fit_seconds": 1.5
+    },
+    "adaboost": {
+      "validation": {
+        "average_precision": 0.11111279857511008,
+        "roc_auc": 0.512258937643553,
+        "precision": 0.11125034809245335,
+        "recall": 0.9455621301775148,
+        "f1": 0.19907811137411238,
+        "confusion_matrix": [
+          [
+            547,
+            6383
+          ],
+          [
+            46,
+            799
+          ]
+        ]
+      },
+      "threshold": 0.25011659082196375,
+      "fit_seconds": 2.05
+    },
+    "hist_gradient_boosting": {
+      "validation": {
+        "average_precision": 0.09634310581746904,
+        "roc_auc": 0.4659427751735444,
+        "precision": 0.10891982469708687,
+        "recall": 1.0,
+        "f1": 0.19644310124375217,
+        "confusion_matrix": [
+          [
+            17,
+            6913
+          ],
+          [
+            0,
+            845
+          ]
+        ]
+      },
+      "threshold": 0.021991643282981525,
+      "fit_seconds": 0.337
+    }
+  },
+  "selected_model": "gaussian_nb",
+  "test_prevalence": 0.31008717310087175,
+  "selected_model_test": {
+    "average_precision": 0.4260935371903156,
+    "roc_auc": 0.6326499137343597,
+    "precision": 0.44951734933472476,
+    "recall": 0.6919678714859437,
+    "f1": 0.5449944646528546,
+    "confusion_matrix": [
+      [
+        3430,
+        2110
+      ],
+      [
+        767,
+        1723
+      ]
+    ]
+  }
+}
